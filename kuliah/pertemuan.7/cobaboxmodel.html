@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coba Box Model</title>
+    <style>
+      .kotak1 {
+        width: 100px;
+        height: 100px;
+        background-color: aquamarine;
+        margin: 50px auto;
+        transition: 0.5s;
+        padding: 15px;
+        border: 5px ridge gray;
+        border-radius: 17px;
+        box-shadow: 8px 8px 12px;
+      }
+
+      .kotak2 {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        margin-left: -100px;
+        transition: 1s;
+        padding: 15px;
+        border: 3px solid yellowgreen ;
+        box-sizing: border-box;
+        box-shadow: 8px 8px 12px;
+      }
+
+      .kotak1:hover{
+        transform: rotate(145deg);
+      }
+
+      .kotak2:hover {
+        transform: translateX(100px);
+
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="kotak1">kotak 1 lo</div>
+    <div class="kotak2">kotak 2 Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, accusamus.</div>
+  </body>
+</html>
