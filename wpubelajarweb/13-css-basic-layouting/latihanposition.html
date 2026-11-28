@@ -169,17 +169,34 @@
       }
 
       .list-2 {
-        padding-top: 15px;
-        padding-bottom: 15px;
+        margin-bottom: 8px;
+        padding: 10px;
         text-align: center;
         font-size: 15px;
+        transition: 0.3s;
       }
 
-      .light-red {
+      .list-2:nth-child(even) {
         background-color: #570808;
-        border-radius: 8px;
-        padding-top: 9px;
-        padding-bottom: 9px;
+        border-radius: 6px;
+      }
+
+      .list-2:hover {
+        transform: scale(1.03);
+        color: #9393fd;
+      }
+
+      main .gallery {
+        text-align: center;
+      }
+
+      main .gallery h3 {
+        text-align: left;
+      }
+
+      main {
+        width: 90%;
+        margin: 40px auto;
       }
     </style>
   </head>
@@ -231,14 +248,14 @@
       <section class="schedule-container">
         <h3 class="current-streaming">🎮 Current Streaming Schedule</h3>
         <ul class="list-schedule">
-          <li class="light-red">
+          <li class="list-2">
             Senin: <span class="blue"> <b>19.00 - 22.00</b></span> (Ranked
             Grind)
           </li>
           <li class="list-2">
             Rabu: <span class="blue"> <b>19.00 - 22.00</b></span> (Aim Training)
           </li>
-          <li class="light-red">
+          <li class="list-2">
             Jumat: <span class="blue"> <b>20.00 - Late</b></span> (Horror Night
             Special)
           </li>
