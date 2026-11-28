@@ -79,6 +79,40 @@
       .nav-menu a:hover::after {
         width: 100%;
       }
+
+      .bio-card {
+        background-color: #6d0000;
+        width: 900px;
+        margin: 50px auto 50px;
+        border-radius: 19px;
+        padding: 25px;
+        border: 3px solid #5a0101;
+        box-shadow: 0 10px 20px rgb(27, 0, 0);
+        overflow: hidden;
+      }
+
+      .bio-img {
+        width: 180px;
+        height: 180px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        border: 5px solid #a60101;
+        border-radius: 12px;
+      }
+
+      .float-left {
+        float: left;
+      }
+
+      .text-clip {
+        padding-top: 20px;
+        padding-bottom: 20px;
+        font-size: 30px;
+        color: transparent;
+        background-image: linear-gradient(to right, blue, yellow);
+        background-clip: text;
+        font-weight: 800;
+      }
     </style>
   </head>
   <body>
@@ -97,16 +131,22 @@
     </nav>
     <main>
       <!-- About Section -->
-      <section class="bio">
+      <section class="bio-card">
         <img
           src="https://picsum.photos/id/65/300/300"
           alt="Z-Gamer Profile"
-          class="bio-img"
+          class="bio-img float-left"
         />
-        <h2>The Legend of Z-Gamer</h2>
+        <h2 class="text-clip">The Legend of Z-Gamer</h2>
         <p>
           Halo, saya Z-Gamer! Seorang veteran FPS yang sudah bergelut di dunia
-          kompetitif sejak tah
+          kompetitif sejak tahun 2018. Perjalanan karier saya dimulai dari
+          sebuah warnet kecil hingga akhirnya bisa membangun komunitas gaming
+          terbesar. Di sini, kita tidak hanya bermain game, tapi belajar
+          bagaimana cara mendominasi setiap pertandingan dengan taktik yang
+          cerdas dan eksekusi yang presisi. Bergabunglah dengan perjalanan saya,
+          dan mari kita tunjukkan pada dunia apa artinya menjadi seorang
+          pro-player sejati!
         </p>
       </section>
       <!-- Profile Status -->
